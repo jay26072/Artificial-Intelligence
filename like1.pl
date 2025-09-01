@@ -1,0 +1,3 @@
+%Facts
+
+like('jay',pizza).
